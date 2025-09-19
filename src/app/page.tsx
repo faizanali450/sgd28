@@ -7,7 +7,7 @@ const HomePage = () => {
     <main className="min-h-screen flex items-center justify-center p-6">
       <div className="flex flex-col md:flex-row items-center bg-white shadow-xl rounded-3xl overflow-hidden max-w-4xl">
         <img
-          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+          src="coding.jpg"
           alt="Home"
           width={500}
           height={400}
